@@ -1,0 +1,17 @@
+﻿**/.pio/
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+**/build/
+**/install/
+**/log/
+**/*.log
+**/*.bak
+**/*.bak_*
+**/*.save
+**/*.save.*
+**/*.broken
+**/*_before_*
+**/*.pt
+.env
+.env.*

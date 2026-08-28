@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -e
+
+source "$HOME/robot_ws/tools/robot_env.sh"
+
+echo "========================================"
+echo " ROBOT CAMERA"
+echo "========================================"
+echo
+
+exec ros2 run robot_vision esp_camera_publisher

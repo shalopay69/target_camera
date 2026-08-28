@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -e
+
+source "$HOME/robot_ws/tools/robot_env.sh"
+
+echo "========================================"
+echo " ROBOT YOLO"
+echo " Python: $(which python3)"
+echo "========================================"
+echo
+
+python3 -c '
+from importlib.metadata import entry_points
+
+eps = entry_points(group="console_scripts")
+ep = next(e for e in eps if e.name == "yolo_detector")
+
+print("YOLO entry point:", ep.value)
+ep.load()()
+'
