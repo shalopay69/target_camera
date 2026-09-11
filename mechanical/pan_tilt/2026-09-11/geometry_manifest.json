@@ -1,0 +1,114 @@
+{
+  "01_PAN_leg_x2": {
+    "quantity": 2,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 12075.456812819435,
+    "bbox_mm": [
+      100.0000002,
+      50.0000002,
+      43.5000002
+    ],
+    "stl_translation": [
+      0,
+      0,
+      1e-07
+    ]
+  },
+  "02_PAN_left_side": {
+    "quantity": 1,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 2412.567573125985,
+    "bbox_mm": [
+      29.85,
+      9.810000000000002,
+      40.2
+    ],
+    "stl_translation": [
+      0,
+      0,
+      -13.899999999999993
+    ]
+  },
+  "03_PAN_right_side": {
+    "quantity": 1,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 2412.5675697590773,
+    "bbox_mm": [
+      29.85,
+      9.810000000000002,
+      40.2
+    ],
+    "stl_translation": [
+      0,
+      0,
+      -13.899999999999995
+    ]
+  },
+  "04_PAN_TILT_adapter": {
+    "quantity": 1,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 3092.418087808451,
+    "bbox_mm": [
+      16.35,
+      40.2,
+      26.5
+    ],
+    "stl_translation": [
+      0,
+      0,
+      13.25
+    ]
+  },
+  "05_ESP_frame": {
+    "quantity": 1,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 6312.582891193386,
+    "bbox_mm": [
+      48.0,
+      51.0,
+      19.6
+    ],
+    "stl_translation": [
+      0,
+      0,
+      9.5
+    ]
+  },
+  "06_ESP_left_cover": {
+    "quantity": 1,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 1407.4836140340483,
+    "bbox_mm": [
+      12.0,
+      50.8,
+      7.0000001
+    ],
+    "stl_translation": [
+      0,
+      0,
+      0.5000001
+    ]
+  },
+  "07_ESP_right_cover": {
+    "quantity": 1,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 611.3764140340503,
+    "bbox_mm": [
+      12.0,
+      20.7,
+      7.0000001
+    ],
+    "stl_translation": [
+      0,
+      0,
+      0.5000001
+    ]
+  }
+}

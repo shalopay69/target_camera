@@ -1,0 +1,119 @@
+{
+  "parts": {
+    "Left_mount": {
+      "valid": true,
+      "solids": 1,
+      "volume": 2412.567573125985
+    },
+    "Right_mount": {
+      "valid": true,
+      "solids": 1,
+      "volume": 2412.5675697590773
+    },
+    "Left_leg": {
+      "valid": true,
+      "solids": 1,
+      "volume": 12075.45681281943
+    },
+    "Right_leg": {
+      "valid": true,
+      "solids": 1,
+      "volume": 12075.45681281943
+    },
+    "direct_mount": {
+      "valid": true,
+      "solids": 1,
+      "volume": 3092.4180878084517
+    },
+    "ESP_frame": {
+      "valid": true,
+      "solids": 1,
+      "volume": 6312.5828911933895
+    },
+    "ESP_left_cover": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1407.483614034054
+    },
+    "ESP_right_cover": {
+      "valid": true,
+      "solids": 1,
+      "volume": 611.3764140340509
+    }
+  },
+  "collisions": [
+    {
+      "a": "PAN_body_1",
+      "b": "Left_mount",
+      "volume": 1.3574438025550916e-05
+    },
+    {
+      "a": "PAN_body_1",
+      "b": "Right_mount",
+      "volume": 1.3574438086884383e-05
+    }
+  ],
+  "invalid_reference_contacts": [],
+  "thread_contacts": [
+    {
+      "a": "Left_mount",
+      "b": "Left_leg_screw_-5_28.5",
+      "volume": 6.479534848028236
+    },
+    {
+      "a": "Left_mount",
+      "b": "Left_leg_screw_-5_38.5",
+      "volume": 6.479534848028229
+    },
+    {
+      "a": "Left_mount",
+      "b": "Left_leg_screw_5_28.5",
+      "volume": 6.479534848028236
+    },
+    {
+      "a": "Left_mount",
+      "b": "Left_leg_screw_5_38.5",
+      "volume": 6.479534848028229
+    },
+    {
+      "a": "Right_mount",
+      "b": "Right_leg_screw_-5_28.5",
+      "volume": 6.479534848028239
+    },
+    {
+      "a": "Right_mount",
+      "b": "Right_leg_screw_-5_38.5",
+      "volume": 6.479534848028229
+    },
+    {
+      "a": "Right_mount",
+      "b": "Right_leg_screw_5_28.5",
+      "volume": 6.479534848028239
+    },
+    {
+      "a": "Right_mount",
+      "b": "Right_leg_screw_5_38.5",
+      "volume": 6.479534848028229
+    },
+    {
+      "a": "ESP_frame",
+      "b": "ESP_cover_screw_left13",
+      "volume": 6.695519342963246
+    },
+    {
+      "a": "ESP_frame",
+      "b": "ESP_cover_screw_left4",
+      "volume": 6.695519342963263
+    },
+    {
+      "a": "ESP_frame",
+      "b": "ESP_cover_screw_right45",
+      "volume": 6.695519342963274
+    },
+    {
+      "a": "ESP_frame",
+      "b": "ESP_cover_screw_right38",
+      "volume": 6.695519342963272
+    }
+  ]
+}

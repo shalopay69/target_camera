@@ -6,6 +6,12 @@ This repository preserves the tested source state from **2026-08-28**: ESP32 fir
 
 > This is a development checkpoint, not a finished portable release. Some paths and device names intentionally match the original Windows/WSL installation.
 
+## Mechanical design — 2026-09-11
+
+The [PAN–TILT mechanical package](mechanical/pan_tilt/2026-09-11/README_RU.md) contains seven individual STL files (eight printed parts), editable STEP models, the assembly, CAD sources, and geometry-check results.
+
+**Status: trial printing and fit checks.** Measured screw and PCB stack dimensions are incorporated. The board's small components and microSD are not fully modelled, the reference servo rear housing is invalid, and physical fit, strength and slicing remain unverified. Plastic Ø2.5 mm pilot holes require M3×0.5 tapping. See the package notes before printing.
+
 ## Architecture
 
 ~~~mermaid
@@ -28,6 +34,7 @@ The HUD renderer sends the final rendered frame directly to the Windows applicat
 | **ros2_ws/src/robot_vision** | ROS 2 camera, YOLO, target-selection and HUD nodes |
 | **ros2_ws/src/servo_bridge** | ROS 2 serial bridge and pan/tilt control nodes |
 | **ros2_ws/tools** | Camera receivers, viewers, benchmark and launch helpers |
+| **mechanical/pan_tilt/2026-09-11** | Trial-print STL/STEP parts, assembly, sources and geometry checks |
 
 Backup, broken and experimental copies are intentionally excluded. Build directories, logs, virtual environments and model weights are also excluded.
 

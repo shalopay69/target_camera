@@ -1,0 +1,45 @@
+{
+  "path": "nativeX -40.6 to -0.6; sampled, not swept certification",
+  "samples": [
+    {
+      "offset_above_seat_mm": 40,
+      "overlaps_mm3": {}
+    },
+    {
+      "offset_above_seat_mm": 30,
+      "overlaps_mm3": {}
+    },
+    {
+      "offset_above_seat_mm": 20,
+      "overlaps_mm3": {}
+    },
+    {
+      "offset_above_seat_mm": 10,
+      "overlaps_mm3": {}
+    },
+    {
+      "offset_above_seat_mm": 5,
+      "overlaps_mm3": {}
+    },
+    {
+      "offset_above_seat_mm": 2,
+      "overlaps_mm3": {}
+    },
+    {
+      "offset_above_seat_mm": 1,
+      "overlaps_mm3": {}
+    },
+    {
+      "offset_above_seat_mm": 0.5,
+      "overlaps_mm3": {}
+    },
+    {
+      "offset_above_seat_mm": 0.1,
+      "overlaps_mm3": {}
+    },
+    {
+      "offset_above_seat_mm": 0,
+      "overlaps_mm3": {}
+    }
+  ]
+}

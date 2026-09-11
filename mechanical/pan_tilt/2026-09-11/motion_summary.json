@@ -1,0 +1,81 @@
+{
+  "angles_step_deg": 0.5,
+  "samples_per_axis": 721,
+  "base_grid_equivalent_states": 5329,
+  "base_top": 55.60078334350387,
+  "rotor_min_bound": [
+    55.95341201163037,
+    "ESP_PCB_reference",
+    39.196587988369636
+  ],
+  "group0_group2_vertical_lower_bound": 0.3526286681264992,
+  "sweeps": {
+    "PAN": {
+      "pair_count": 415,
+      "problems": [
+        {
+          "a": "PAN_body_1",
+          "b": "PAN_horn",
+          "min_mesh_distance": 0.24859726885276442,
+          "intervals_of_samples_under_0_5": [
+            [
+              -180.0,
+              180.0
+            ]
+          ],
+          "zero_or_negative_distance_samples_not_collision_count": 0,
+          "nearest_sample_angle": -171.0
+        },
+        {
+          "a": "Left_mount",
+          "b": "direct_mount",
+          "min_mesh_distance": 0.489232800289027,
+          "intervals_of_samples_under_0_5": [
+            [
+              -180.0,
+              180.0
+            ]
+          ],
+          "zero_or_negative_distance_samples_not_collision_count": 0,
+          "nearest_sample_angle": 140.0
+        },
+        {
+          "a": "Right_mount",
+          "b": "direct_mount",
+          "min_mesh_distance": 0.4899449230226988,
+          "intervals_of_samples_under_0_5": [
+            [
+              -180.0,
+              180.0
+            ]
+          ],
+          "zero_or_negative_distance_samples_not_collision_count": 0,
+          "nearest_sample_angle": -169.5
+        }
+      ]
+    },
+    "TILT": {
+      "pair_count": 943,
+      "problems": [
+        {
+          "a": "TILT_body_1",
+          "b": "TILT_horn",
+          "min_mesh_distance": 0.2485972688527581,
+          "intervals_of_samples_under_0_5": [
+            [
+              -180.0,
+              180.0
+            ]
+          ],
+          "zero_or_negative_distance_samples_not_collision_count": 0,
+          "nearest_sample_angle": 102.0
+        }
+      ]
+    }
+  },
+  "limits": [
+    "mesh chord tolerance .025 mm; B-Rep followup required near contacts",
+    "colliding sample intervals are not continuously certified boundaries",
+    "same-group collisions logged separately; full assembly not approved"
+  ]
+}

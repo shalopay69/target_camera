@@ -1,0 +1,51 @@
+{
+  "01_PAN_leg_x2.stl": {
+    "triangles": 7736,
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "volume_mm3": 12075.592753393474
+  },
+  "02_PAN_left_side.stl": {
+    "triangles": 9104,
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "volume_mm3": 2412.755303842981
+  },
+  "03_PAN_right_side.stl": {
+    "triangles": 9104,
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "volume_mm3": 2412.7544856219206
+  },
+  "04_PAN_TILT_adapter.stl": {
+    "triangles": 6572,
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "volume_mm3": 3092.234936827231
+  },
+  "05_ESP_frame.stl": {
+    "triangles": 3456,
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "volume_mm3": 6312.699219346083
+  },
+  "06_ESP_left_cover.stl": {
+    "triangles": 1668,
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "volume_mm3": 1407.5002241572017
+  },
+  "07_ESP_right_cover.stl": {
+    "triangles": 1280,
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "volume_mm3": 611.3930286763592
+  }
+}

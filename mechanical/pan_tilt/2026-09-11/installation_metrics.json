@@ -1,0 +1,129 @@
+{
+  "fasteners": {
+    "Left_leg_screw_-5_28.5": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "Left_leg_screw_-5_38.5": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "Left_leg_screw_5_28.5": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "Left_leg_screw_5_38.5": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "Right_leg_screw_-5_28.5": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "Right_leg_screw_-5_38.5": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "Right_leg_screw_5_28.5": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "Right_leg_screw_5_38.5": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "PAN_stock_front_-17.2_-10.25": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "PAN_stock_front_-17.2_10.25": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "PAN_stock_front_3.5_-10.25": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "PAN_stock_front_3.5_10.25": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "PAN_stock_rear_-17.2_-10.25": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "PAN_stock_rear_-17.2_10.25": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "PAN_stock_rear_7.25_-10.25": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "PAN_stock_rear_7.25_10.25": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "TILT_stock_front_3.5_-10.25": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "TILT_stock_front_3.5_10.25": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "TILT_stock_rear_7.25_-10.25": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "TILT_stock_rear_7.25_10.25": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "PAN_mount_screw_-14.7_-5": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "PAN_mount_screw_-14.7_5": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "PAN_mount_screw_-4.7_-5": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "PAN_mount_screw_-4.7_5": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "ESP_horn_screw_12.85": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "ESP_horn_screw_26.85": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "ESP_cover_screw_left13": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "ESP_cover_screw_left4": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "ESP_cover_screw_right45": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    },
+    "ESP_cover_screw_right38": {
+      "head_route_hits": {},
+      "driver_hits": {}
+    }
+  },
+  "limits": [
+    "Head/driver sweeps include only a 25mm straight tool segment, not handle/hand geometry",
+    "Stock screws use user approximate 2x6 / head 3.5x1.5 envelope",
+    "TILT body insertion tested separately; cable routing not modeled"
+  ]
+}

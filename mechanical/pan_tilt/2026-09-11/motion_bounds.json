@@ -1,0 +1,183 @@
+{
+  "sweeps": {
+    "pan": {
+      "minimum_bound": 0.33236063538939625,
+      "worst_pairs": [
+        {
+          "a": "Left_mount",
+          "b": "direct_mount",
+          "sample_min": 0.489232800289027,
+          "sample_angle": 140.0,
+          "between_samples_allowance": 0.10687216489963074,
+          "estimated_lower_bound": 0.33236063538939625,
+          "exact_gap_at_sample": 0.4891053525248559
+        },
+        {
+          "a": "Right_mount",
+          "b": "direct_mount",
+          "sample_min": 0.4899449230226988,
+          "sample_angle": -169.5,
+          "between_samples_allowance": 0.10687216489963074,
+          "estimated_lower_bound": 0.3330727581230681,
+          "exact_gap_at_sample": 0.4891053525248569
+        },
+        {
+          "a": "PAN_stock_front_-17.2_10.25",
+          "b": "direct_mount",
+          "sample_min": 0.7000000000000028,
+          "sample_angle": -180.0,
+          "between_samples_allowance": 0.10687216489963074,
+          "estimated_lower_bound": 0.5431278351003721
+        },
+        {
+          "a": "PAN_stock_front_-17.2_-10.25",
+          "b": "direct_mount",
+          "sample_min": 0.70000000000001,
+          "sample_angle": -180.0,
+          "between_samples_allowance": 0.10687216489963074,
+          "estimated_lower_bound": 0.5431278351003792
+        },
+        {
+          "a": "PAN_horn",
+          "b": "Left_mount",
+          "sample_min": 0.8893290722200411,
+          "sample_angle": -13.0,
+          "between_samples_allowance": 0.059238392183111055,
+          "estimated_lower_bound": 0.78009068003693
+        },
+        {
+          "a": "PAN_horn",
+          "b": "Right_mount",
+          "sample_min": 0.8900583757856158,
+          "sample_angle": 10.5,
+          "between_samples_allowance": 0.059238392183111055,
+          "estimated_lower_bound": 0.7808199836025047
+        },
+        {
+          "a": "PAN_body_5",
+          "b": "direct_mount",
+          "sample_min": 1.500000000000007,
+          "sample_angle": -180.0,
+          "between_samples_allowance": 0.10687216489963074,
+          "estimated_lower_bound": 1.3431278351003764
+        },
+        {
+          "a": "Left_mount",
+          "b": "PAN_mount_screw_-4.7_5",
+          "sample_min": 1.9181770887045202,
+          "sample_angle": 174.0,
+          "between_samples_allowance": 0.04782266035615735,
+          "estimated_lower_bound": 1.8203544283483628
+        },
+        {
+          "a": "Left_mount",
+          "b": "PAN_mount_screw_-14.7_5",
+          "sample_min": 1.9184159366298705,
+          "sample_angle": -96.0,
+          "between_samples_allowance": 0.04782266035615733,
+          "estimated_lower_bound": 1.8205932762737131
+        },
+        {
+          "a": "Left_mount",
+          "b": "PAN_mount_screw_-4.7_-5",
+          "sample_min": 1.918536396234416,
+          "sample_angle": 84.0,
+          "between_samples_allowance": 0.04782266035615736,
+          "estimated_lower_bound": 1.8207137358782586
+        }
+      ]
+    },
+    "tilt": {
+      "minimum_bound": 1.2979909038434039,
+      "worst_pairs": [
+        {
+          "a": "TILT_body_5",
+          "b": "ESP_frame",
+          "sample_min": 1.4999999999999858,
+          "sample_angle": -180.0,
+          "between_samples_allowance": 0.15200909615658179,
+          "estimated_lower_bound": 1.2979909038434039,
+          "exact_gap_at_sample": 1.499999999999993
+        },
+        {
+          "a": "TILT_body_1",
+          "b": "ESP_frame",
+          "sample_min": 2.09999999999998,
+          "sample_angle": 162.5,
+          "between_samples_allowance": 0.15200909615658179,
+          "estimated_lower_bound": 1.8979909038433982,
+          "exact_gap_at_sample": 2.0999999999999517
+        },
+        {
+          "a": "TILT_body_5",
+          "b": "ESP_horn_screw_12.85",
+          "sample_min": 2.5002136146600296,
+          "sample_angle": -116.0,
+          "between_samples_allowance": 0.044202172675642304,
+          "estimated_lower_bound": 2.406011441984387
+        },
+        {
+          "a": "TILT_body_5",
+          "b": "ESP_horn_screw_26.85",
+          "sample_min": 2.5002136244352275,
+          "sample_angle": 104.0,
+          "between_samples_allowance": 0.044202172675642366,
+          "estimated_lower_bound": 2.406011451759585
+        },
+        {
+          "a": "TILT_body_1",
+          "b": "ESP_horn_screw_26.85",
+          "sample_min": 2.6999999999999886,
+          "sample_angle": -180.0,
+          "between_samples_allowance": 0.044202172675642366,
+          "estimated_lower_bound": 2.6057978273243463
+        },
+        {
+          "a": "TILT_body_1",
+          "b": "ESP_horn_screw_12.85",
+          "sample_min": 2.6999999999999957,
+          "sample_angle": -180.0,
+          "between_samples_allowance": 0.044202172675642304,
+          "estimated_lower_bound": 2.605797827324354
+        },
+        {
+          "a": "TILT_body_1",
+          "b": "ESP_right_cover",
+          "sample_min": 3.499999999999986,
+          "sample_angle": 44.0,
+          "between_samples_allowance": 0.11417729613682567,
+          "estimated_lower_bound": 3.3358227038631605
+        },
+        {
+          "a": "direct_mount",
+          "b": "ESP_cover_screw_right38",
+          "sample_min": 3.8459429558501914,
+          "sample_angle": 135.5,
+          "between_samples_allowance": 0.10539581273224119,
+          "estimated_lower_bound": 3.6905471431179504
+        },
+        {
+          "a": "direct_mount",
+          "b": "ESP_frame",
+          "sample_min": 4.010265202647631,
+          "sample_angle": 62.0,
+          "between_samples_allowance": 0.15200909615658179,
+          "estimated_lower_bound": 3.808256106491049
+        },
+        {
+          "a": "TILT_stock_front_3.5_-10.25",
+          "b": "ESP_frame",
+          "sample_min": 4.017450944549066,
+          "sample_angle": 177.5,
+          "between_samples_allowance": 0.15200909615658179,
+          "estimated_lower_bound": 3.815441848392484
+        }
+      ]
+    }
+  },
+  "limits": [
+    "Motion sampled on larger side-mount geometry before final rear relief; final material removal cannot introduce collisions",
+    "Mesh bound uses 0.05 mm allowance; source servo rear B-Rep invalid; no physical certification",
+    "Factory horn/body pairs excluded; shaft/horn excluded by original motion script"
+  ]
+}
